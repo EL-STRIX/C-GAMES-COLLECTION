@@ -1,7 +1,7 @@
 # C Games Collection
 
 [![CI Build](https://github.com/EL-STRIX/C-GAMES-COLLECTION/actions/workflows/build.yml/badge.svg)](https://github.com/EL-STRIX/C-GAMES-COLLECTION/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 A collection of mini-games developed in C, featuring native Graphical User Interfaces (GUIs) powered by GTK4.
 
@@ -147,4 +147,4 @@ Contributions are welcome. Please read our [Contributing Guidelines](.github/CON
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [GNU General Public License v3.0](LICENSE).
